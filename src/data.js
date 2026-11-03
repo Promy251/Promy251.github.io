@@ -59,6 +59,14 @@ export const projects = [
     live: null,
     code: 'https://github.com/Promy251/Event-Ease',
   },
+  {
+    name: 'IronTrack',
+    description:
+      'A gym tracker Android app for logging workouts set by set (exercise, weight, reps, and warm- up sets) and tracking body-weight progress toward a goal. Users sign up with email and password, and each user\'s data is stored securely in the cloud.',
+    tags: ['Android', 'Firebase Auth', 'Cloud Firestore'],
+    live: null,
+    code: 'https://github.com/Promy251/IronTrack',
+  },
 ]
 
 export const skills = [
