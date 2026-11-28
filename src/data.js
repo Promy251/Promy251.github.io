@@ -67,6 +67,14 @@ export const projects = [
     live: null,
     code: 'https://github.com/Promy251/IronTrack',
   },
+  {
+    name: 'Friends Trivia Battle',
+    description:
+      'A two-player quiz game for fans of the TV show Friends. Players take turns answering trivia questions and compete for the higher score.',
+    tags: ['HTML', 'CSS', 'JavaScript'],
+    live: 'https://promy251.github.io/friends-trivia-battle/',
+    code: 'https://github.com/Promy251/friends-trivia-battle',
+  },
 ]
 
 export const skills = [
