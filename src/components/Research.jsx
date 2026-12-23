@@ -46,7 +46,7 @@ function Research() {
 
               {paper.link && (
                 <a className="paper-link" href={paper.link} target="_blank" rel="noreferrer">
-                  Read on IEEE Xplore →
+                  View Paper →
                 </a>
               )}
             </article>
