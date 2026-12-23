@@ -19,18 +19,18 @@ export const papers = [
   {
     title:
       'BanglaIEHS: A Novel Dataset and Multi-Task Contrastive Framework for Target-Aware Bengali Hate Speech Classification',
-    authors: 'Tasnia Haque Promy, et al.',
-    venue: 'COMPAS 2026',
-    status: 'Accepted',
-    link: null,
+    authors: 'Tasnia Haque Promy, S.M. Minhaj Chowdhury, Kulsuma Tuj Johura Toma, Soumik Paul Jisun, Md Arifuzzaman',
+    venue: 'IEEE COMPAS 2026',
+    status: 'Published',
+    link: 'https://ieeexplore.ieee.org/document/11834097',
   },
   {
     title:
       'Evaluating LLM-Generated Synthetic Tabular Data for Classification: A Train-on-Synthetic, Test-on-Real Benchmark of ChatGPT, Gemini, and Copilot',
-    authors: 'Tasnia Haque Promy, et al.',
-    venue: 'COMPAS 2026',
-    status: 'Accepted',
-    link: null,
+    authors: 'Pulock Deb Roy, Zabin Tasmin, Badar Hossain, Tasnia Haque Promy, Umashanker Gupta Chowdhury, Angshu Dey, Md. Jalal Uddin Chowdhury',
+    venue: 'IEEE COMPAS 2026',
+    status: 'Published',
+    link: 'https://ieeexplore.ieee.org/document/11834095',
   },
 ]
 
