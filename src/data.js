@@ -21,6 +21,9 @@ export const papers = [
       'BanglaIEHS: A Novel Dataset and Multi-Task Contrastive Framework for Target-Aware Bengali Hate Speech Classification',
     authors: 'Tasnia Haque Promy, S.M. Minhaj Chowdhury, Kulsuma Tuj Johura Toma, Soumik Paul Jisun, Md Arifuzzaman',
     venue: 'IEEE COMPAS 2026',
+    tags: ['Bangla NLP', 'Hate speech', 'Dataset', 'BanglaBERT'],
+    summary:
+      'We built a dataset of 14,003 Bangla social media comments, each labelled for how intense the hate is and who it targets. Our multi-task model, based on BanglaBERT, reached 85% accuracy on hate intensity and beat every baseline we tested.',
     status: 'Published',
     link: 'https://ieeexplore.ieee.org/document/11834097',
   },
@@ -29,6 +32,9 @@ export const papers = [
       'Evaluating LLM-Generated Synthetic Tabular Data for Classification: A Train-on-Synthetic, Test-on-Real Benchmark of ChatGPT, Gemini, and Copilot',
     authors: 'Pulock Deb Roy, Zabin Tasmin, Badar Hossain, Tasnia Haque Promy, Umashanker Gupta Chowdhury, Angshu Dey, Md. Jalal Uddin Chowdhury',
     venue: 'IEEE COMPAS 2026',
+    tags: ['LLM evaluation', 'Synthetic data', 'Classification'],
+    summary:
+      'We asked ChatGPT, Gemini and Copilot to generate synthetic student performance data, trained ten classifiers on it, and tested them on real records. ChatGPT data worked nearly as well as real data, Copilot was inconsistent, and Gemini carried little useful signal.',
     status: 'Published',
     link: 'https://ieeexplore.ieee.org/document/11834095',
   },
